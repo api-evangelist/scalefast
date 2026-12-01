@@ -1,4 +1,4 @@
-# Scalefast
+# ESW
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Scalefast is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by adaraventurepartners) and added to the network as a stub for full-pipeline profiling.
+ESW (formerly Scalefast) is a global ecommerce platform that helps brands scale internationally by consolidating fragmented commerce infrastructure, handling payments, fulfillment, compliance, and customer experience across 200+ markets. With offices in the US, Ireland, Spain, the UK, France, Italy and Singapore, ESW serves leading retailers worldwide.
+
+**Areas:** Ecommerce · Platform · International · B2B · API
+
+## ESW on APIs.io
+
+Everything profiled for ESW is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scalefast/](https://apis.io/providers/scalefast/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ESW API](https://apis.io/apis/scalefast/scalefast-api/) — ESW API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Scalefast Webhooks](https://apis.io/asyncapis/scalefast/scalefast-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetReturnsV1IdentifierReturnOrdersResponse](https://apis.io/schemas/scalefast/scalefast-get-returns-v1-identifier-return-orders-response/)
+- [PostApiV2OrderResponse](https://apis.io/schemas/scalefast/scalefast-post-api-v2-order-response/)
+- [PostReturnsV1IdentifierLabelRequest](https://apis.io/schemas/scalefast/scalefast-post-returns-v1-identifier-label-request/)
+- [PostReturnsV1IdentifierLiteReturnOrdersResponse](https://apis.io/schemas/scalefast/scalefast-post-returns-v1-identifier-lite-return-orders-response/)
+- [PostReturnsV1IdentifierOrdersOrderreferenceReturnOrdersRespo](https://apis.io/schemas/scalefast/scalefast-post-returns-v1-identifier-orders-orderreference-return-orders-respo/)
+- [PostV1PickpackAdvancedshippingnoticeRequest](https://apis.io/schemas/scalefast/scalefast-post-v1-pickpack-advancedshippingnotice-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Scalefast Context](https://apis.io/jsonld/scalefast/scalefast-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ESW API Rules](https://apis.io/rules/scalefast/scalefast-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ESW Authentication](https://apis.io/security/scalefast/scalefast-authentication/)
+- [ESW Domain Security](https://apis.io/security/scalefast/scalefast-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://esw.com/)
+- [Documentation](https://developer.esw.com/)
+- [Getting started](https://developer.esw.com/getting-started/get-started-with-esw/readme)
+- [API reference](https://developer.esw.com/llms-full.txt)
+- [Support](https://help.esw.com)
+- [Changelog](https://developer.esw.com/changelog)
+- [Blog](https://esw.com/resources/blog/)
+- [Terms of service](https://esw.com/terms-and-conditions-of-use/)
+- [Privacy policy](https://esw.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 26.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scalefast/](https://apis.io/providers/scalefast/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ESW: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scalefast/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
